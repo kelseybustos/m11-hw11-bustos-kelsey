@@ -1,0 +1,75 @@
+
+
+/*
+
+#carouselExample video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+@media screen and (max-width: 1000px) {
+
+.carousel-inner {
+        width: 150px;
+        height: auto;
+        max-width: 100%;
+    }
+.video {
+        width: 150px;
+        height: auto;
+        max-width: 100%;
+    }
+    
+.carousel-item active{
+        width: 150px;
+        height: auto;
+        max-width: 100%;
+    }
+
+.carousel-item{
+        width: 150px;
+        height: auto;
+        max-width: 100%;
+    }
+
+    
+.carouselExample{
+        width: 150px;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .carouselslide{
+        width: 150px;
+        height: auto;
+        max-width: 100%;
+    }
+
+
+    #carouselExample .carousel-inner {
+        width: 100%;
+    }
+
+    #carouselExample .carousel-item {
+        width: 100%;
+    }
+
+    #carouselExample video {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    #carouselExample .carousel-slide .carousel-inner .carousel-item-active video {
+        width: 100%;
+        max-width: 150px;;
+        height: auto; 
+    }
+
+}
+
+
+
+*/
